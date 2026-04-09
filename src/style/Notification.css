@@ -1,0 +1,131 @@
+/* Notification Page Layout */
+.notification-page {
+  padding: 30px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #2c3e50;
+}
+/* Page Title */
+.notification-page h2 {
+  font-size: 28px;     /* ✅ bigger text size */
+  font-weight: 600;    /* ✅ extra bold */
+  color: #1a1a1a;      /* dark for strong contrast */
+  margin-bottom: 20px; /* spacing below the title */
+  letter-spacing: 0.4px; /* slight spacing for emphasis */
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: #ecf0f1;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #dfe6e9;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #ecf0f1;
+  color: #2c3e50;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.tab-btn:hover {
+  background: #dfe6e9;
+}
+
+.tab-btn.active {
+  background: #3f134e;
+  color: #fff;
+}
+
+/* Notification List */
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notif-row {
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;        /* ✅ simple border */
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.notif-row:hover {
+  background: #fdfdfd;
+}
+
+.notif-row.unread {
+  border: 1px solid #33104a;     /* ✅ thicker border for unread */
+}
+
+.notif-row.read {
+  border: 1px solid #95a5a6;
+  opacity: 0.9;
+}
+
+/* Bold message text */
+.notif-row div:first-child {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.timestamp {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-top: 6px;
+}

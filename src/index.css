@@ -1,0 +1,7 @@
+.main-content {
+  background-color: #f3f0f9;  /* faint lavender */
+  min-height: calc(100vh - 70px); /* account for header height */
+  margin-left: 260px;             /* account for sidebar width */
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}

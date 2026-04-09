@@ -1,0 +1,42 @@
+/* App.css */
+.app-container {
+  display: flex;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  margin-left: 260px; /* match sidebar width */
+  transition: margin-left 0.4s ease;
+}
+
+.main-content.sidebar-collapsed {
+  margin-left: 80px; /* match collapsed sidebar width */
+}
+
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  margin-top: 70px; /* ✅ same as header height */
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes scroll {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.scroll-text {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll 12s linear infinite;
+  font-weight: bold;
+  font-size: 18px;
+}
+
